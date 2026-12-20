@@ -68,7 +68,7 @@ class Store(context: Context) {
     }
 
     companion object {
-        const val DEFAULT_RELAY = "wss://rn.tooldex.bond/phone-ws"
+        const val DEFAULT_RELAY = "wss://your-relay.example.com/phone-ws"
         private const val KEY_ALIAS = "phone_agent_token"
         private const val TRANSFORMATION = "AES/GCM/NoPadding"
         private const val IV_BYTES = 12

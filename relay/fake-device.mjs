@@ -1,5 +1,5 @@
 // Fake phone: connects to relay /ws and answers commands with canned screen data.
-// Usage: RELAY_WS=wss://rn.tooldex.bond/phone-ws DEVICE_ID=fake-1 DEVICE_TOKEN=... node fake-device.mjs
+// Usage: RELAY_WS=wss://your-relay.example.com/phone-ws DEVICE_ID=fake-1 DEVICE_TOKEN=... node fake-device.mjs
 import WebSocket from "ws";
 
 const URL_ = process.env.RELAY_WS || "ws://127.0.0.1:8932/ws";
