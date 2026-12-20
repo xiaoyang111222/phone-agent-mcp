@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Agent</string>
+    <string name="a11y_label">Phone Agent 远程控制</string>
+    <string name="a11y_description">允许 Phone Agent 读取屏幕内容并执行点按、输入等操作，用于经自有中转服务器的远程控制。屏幕文本与截图会发送到你配置的中转服务器。</string>
+    <string name="a11y_summary">经自有中转远程控制本机</string>
+</resources>

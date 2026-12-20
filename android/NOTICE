@@ -1,0 +1,10 @@
+MuseDive for Android
+Copyright 2026 notef
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software translated from the Muse Gadget SDK
+(https://github.com/facebookincubator/muse-gadget-sdk, commit 6a1630e),
+Copyright (c) Meta Platforms, Inc. and affiliates,
+licensed under the Apache License, Version 2.0.
+The translation follows MuseDive for iPhone's Swift port of the same SDK.
